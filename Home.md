@@ -8,3 +8,5 @@ This file serves as an introduction to your Knowledge Base, it is displayed on t
 * Ways for it to be integrated into drupal: not really
 * Ways for related information to be linked together and picked apart: not really
 * Have a way for team to get feedback on how useful the article is: not really
+
+no images can be uploaded, they have to be hosted elsewhere

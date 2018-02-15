@@ -8,7 +8,7 @@ Can you search from this page? from above, top bar, terrible UX
 Knowledge base entry point with search: https://github.com/massgov/support-test/wiki
 
 
-Ways for it to be integrated into drupal
+[Ways for it to be integrated into drupal]
 
 
 Ways for related information to be linked together and picked apart
